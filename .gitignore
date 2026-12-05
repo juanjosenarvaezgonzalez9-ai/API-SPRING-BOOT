@@ -1,0 +1,39 @@
+# Variables de entorno (nunca subir credenciales)
+.env
+**/.env
+
+# Dependencias Node / Front-end
+node_modules/
+**/node_modules/
+
+# Compilación Maven / Java
+target/
+**/target/
+build/
+**/build/
+*.jar
+*.war
+*.class
+
+# IDEs y editores
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.sts4-cache
+.apt_generated
+.factorypath
+.springBeans
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+HELP.md
